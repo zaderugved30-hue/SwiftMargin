@@ -1,0 +1,17 @@
+# Local credentials and temporary files
+.env
+.env.*
+*.pem
+*.key
+pgpass.conf
+.pgpass
+*.log
+*.bak
+*.dump
+*.backup
+.vscode/
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+*.zip

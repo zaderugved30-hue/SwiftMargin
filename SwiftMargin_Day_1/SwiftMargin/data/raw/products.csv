@@ -1,0 +1,61 @@
+product_id,product_name,category,unit_price,unit_cost
+P001,Milk 1L,Dairy,66,54
+P002,Curd 400g,Dairy,48,38
+P003,Butter 100g,Dairy,60,49
+P004,Paneer 200g,Dairy,95,78
+P005,Cheese 200g,Dairy,148,122
+P006,Buttermilk 1L,Dairy,55,46
+P007,Yogurt 400g,Dairy,92,73
+P008,Cream 200ml,Dairy,78,65
+P009,Ghee 500ml,Dairy,340,275
+P010,Lassi 1L,Dairy,90,77
+P011,Bananas 1kg,Produce,54,40
+P012,Apples 1kg,Produce,189,138
+P013,Oranges 1kg,Produce,120,84
+P014,Spinach 250g,Produce,32,22
+P015,Onions 1kg,Produce,45,31
+P016,Potatoes 1kg,Produce,38,28
+P017,Tomatoes 1kg,Produce,48,34
+P018,Grapes 500g,Produce,98,68
+P019,Carrots 1kg,Produce,70,49
+P020,Cucumbers 1kg,Produce,58,44
+P021,Rice 1kg,Pantry,110,88
+P022,Atta 5kg,Pantry,259,217
+P023,Sugar 1kg,Pantry,52,44
+P024,Salt 1kg,Pantry,26,22
+P025,Oil 1L,Pantry,162,136
+P026,Toor dal 1kg,Pantry,151,122
+P027,Rajma 500g,Pantry,115,97
+P028,Poha 1kg,Pantry,90,75
+P029,Oats 1kg,Pantry,188,159
+P030,Besan 1kg,Pantry,109,86
+P031,Chips 100g,Snacks,50,38
+P032,Cookies 200g,Snacks,72,54
+P033,Namkeen 400g,Snacks,119,85
+P034,Chocolate 100g,Snacks,99,71
+P035,Popcorn 100g,Snacks,55,41
+P036,Crackers 200g,Snacks,65,49
+P037,Peanuts 250g,Snacks,74,57
+P038,Cashews 250g,Snacks,259,195
+P039,Almonds 250g,Snacks,245,184
+P040,Muesli 500g,Snacks,295,220
+P041,Tea 250g,Drinks,149,119
+P042,Coffee 100g,Drinks,209,157
+P043,Orange juice 1L,Drinks,125,100
+P044,Cola 2L,Drinks,94,70
+P045,Soda 750ml,Drinks,28,22
+P046,Coconut water 1L,Drinks,169,131
+P047,Mango drink 1L,Drinks,89,66
+P048,Lime juice 500ml,Drinks,98,72
+P049,Apple juice 1L,Drinks,130,96
+P050,Water 2L,Drinks,36,29
+P051,Dishwash 500ml,Home care,118,88
+P052,Detergent 1kg,Home care,199,145
+P053,Floor cleaner 1L,Home care,190,144
+P054,Tissues 100pcs,Home care,85,60
+P055,Soap 4pcs,Home care,145,106
+P056,Handwash 500ml,Home care,105,80
+P057,Shampoo 200ml,Home care,229,175
+P058,Toothpaste 150g,Home care,108,80
+P059,Laundry liquid 1L,Home care,230,172
+P060,Garbage bags 30pcs,Home care,119,84
