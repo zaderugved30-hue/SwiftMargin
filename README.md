@@ -19,6 +19,6 @@ This teaching dataset covers 100,000 delivered orders across 12 fictional dark s
 
 ## Getting started
 
-Read [Day 1](docs/day_1.md) for the database setup, first CSV import and Git steps. See the [project guide](docs/SwiftMargin_7_Day_Guide.md) for file definitions, calculations and daily checkpoints.
+Read [Day 1](docs/project_setup.md) for the database setup, first CSV import and Git steps. See the [project guide](docs/project_implementation_guide.md) for file definitions, calculations and daily checkpoints.
 
 The repository starts with the source data and store setup scripts. Later SQL, dashboard files and the final findings belong in `sql/`, `powerbi/` and `reports/` respectively.

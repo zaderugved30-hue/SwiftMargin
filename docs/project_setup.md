@@ -61,7 +61,7 @@ Header skips the column names. The delimiter separates the fields. CSV import us
 
 ## 5. Verify the result · 10 minutes
 
-Open `sql/02_check_stores.sql` and highlight and execute each statement separately. Check all three results.
+Open `sql/02_validate_stores.sql` and highlight and execute each statement separately. Check all three results.
 
 - 12 total rows, 12 unique store IDs, 3 cities and zero blank rows.
 - Mumbai, Navi Mumbai and Pune have 4 stores each.

@@ -65,7 +65,7 @@ Use NULLIF in SQL and DIVIDE in DAX when a denominator can be zero. Recalculate 
 
 | Day | Main work and reason | Evidence to save |
 | --- | --- | --- |
-| 1 · 22 Dec | Follow docs/day_1.md. Check the files, create the database and import stores to test the workflow on 12 rows. | 12 unique stores, four per city, repository URL and first commit |
+| 1 · 22 Dec | Follow docs/project_setup.md. Check the files, create the database and import stores to test the workflow on 12 rows. | 12 unique stores, four per city, repository URL and first commit |
 | 2 · 23 Dec | Create the other five tables and import products, store_days, orders, order_items, then wastage. Define keys so broken links cannot pass unnoticed. | SQL scripts and six matching counts |
 | 3 · 24 Dec | Check keys, dates, signs and coverage. Build order and daily views to prevent repeated costs. | Quality log, order 1 result, view counts and control totals |
 | 4 · 25 Dec | Rank stores, compare high-cost deliveries, study discounts, waste and open-day volumes to explain differences. | SQL analysis, small results tables and three findings with numbers |
