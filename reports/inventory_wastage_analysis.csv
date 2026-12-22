@@ -1,0 +1,474 @@
+store_id,product_id,product_name,category,waste_records,units_wasted,waste_cost,product_rank,local_rank
+S01,P009,Ghee 500ml,Dairy,14,25,6875.00,1,1
+S01,P012,Apples 1kg,Produce,8,18,2484.00,3,2
+S01,P005,Cheese 200g,Dairy,9,17,2074.00,2,3
+S01,P001,Milk 1L,Dairy,12,26,1404.00,10,4
+S01,P007,Yogurt 400g,Dairy,10,19,1387.00,7,5
+S01,P013,Oranges 1kg,Produce,6,16,1344.00,4,6
+S01,P003,Butter 100g,Dairy,12,27,1323.00,9,7
+S01,P017,Tomatoes 1kg,Produce,16,28,952.00,16,8
+S01,P010,Lassi 1L,Dairy,6,12,924.00,5,9
+S01,P006,Buttermilk 1L,Dairy,12,20,920.00,11,10
+S01,P011,Bananas 1kg,Produce,12,21,840.00,13,11
+S01,P019,Carrots 1kg,Produce,10,17,833.00,12,12
+S01,P018,Grapes 500g,Produce,8,12,816.00,8,13
+S01,P002,Curd 400g,Dairy,9,18,684.00,14,14
+S01,P008,Cream 200ml,Dairy,7,9,585.00,6,15
+S01,P052,Detergent 1kg,Home care,2,4,580.00,28,16
+S01,P016,Potatoes 1kg,Produce,12,20,560.00,17,17
+S01,P004,Paneer 200g,Dairy,3,7,546.00,6,18
+S01,P014,Spinach 250g,Produce,13,24,528.00,21,19
+S01,P042,Coffee 100g,Drinks,1,3,471.00,25,20
+S01,P022,Atta 5kg,Pantry,1,2,434.00,19,21
+S01,P025,Oil 1L,Pantry,1,3,408.00,31,22
+S01,P020,Cucumbers 1kg,Produce,5,9,396.00,15,23
+S01,P034,Chocolate 100g,Snacks,2,5,355.00,40,24
+S01,P015,Onions 1kg,Produce,6,11,341.00,18,25
+S01,P055,Soap 4pcs,Home care,1,3,318.00,34,26
+S01,P056,Handwash 500ml,Home care,1,3,240.00,29,27
+S01,P023,Sugar 1kg,Pantry,2,4,176.00,54,28
+S01,P051,Dishwash 500ml,Home care,1,2,176.00,47,28
+S01,P060,Garbage bags 30pcs,Home care,1,2,168.00,42,29
+S01,P047,Mango drink 1L,Drinks,2,2,132.00,44,30
+S01,P054,Tissues 100pcs,Home care,1,2,120.00,49,31
+S01,P043,Orange juice 1L,Drinks,1,1,100.00,38,32
+S01,P027,Rajma 500g,Pantry,1,1,97.00,33,33
+S01,P050,Water 2L,Drinks,1,3,87.00,52,34
+S01,P030,Besan 1kg,Pantry,1,1,86.00,37,35
+S01,P032,Cookies 200g,Snacks,1,1,54.00,53,36
+S01,P024,Salt 1kg,Pantry,1,1,22.00,55,37
+S02,P009,Ghee 500ml,Dairy,10,19,5225.00,1,1
+S02,P010,Lassi 1L,Dairy,13,28,2156.00,5,2
+S02,P012,Apples 1kg,Produce,6,14,1932.00,3,3
+S02,P005,Cheese 200g,Dairy,5,13,1586.00,2,4
+S02,P018,Grapes 500g,Produce,9,20,1360.00,8,5
+S02,P007,Yogurt 400g,Dairy,9,17,1241.00,7,6
+S02,P003,Butter 100g,Dairy,12,24,1176.00,9,7
+S02,P008,Cream 200ml,Dairy,8,17,1105.00,6,8
+S02,P013,Oranges 1kg,Produce,9,13,1092.00,4,9
+S02,P001,Milk 1L,Dairy,8,17,918.00,10,10
+S02,P002,Curd 400g,Dairy,11,23,874.00,14,11
+S02,P017,Tomatoes 1kg,Produce,11,25,850.00,16,12
+S02,P055,Soap 4pcs,Home care,3,8,848.00,34,13
+S02,P011,Bananas 1kg,Produce,9,20,800.00,13,14
+S02,P004,Paneer 200g,Dairy,5,10,780.00,6,15
+S02,P006,Buttermilk 1L,Dairy,9,16,736.00,11,16
+S02,P019,Carrots 1kg,Produce,7,15,735.00,12,17
+S02,P015,Onions 1kg,Produce,11,22,682.00,18,18
+S02,P026,Toor dal 1kg,Pantry,2,5,610.00,35,19
+S02,P020,Cucumbers 1kg,Produce,7,13,572.00,15,20
+S02,P016,Potatoes 1kg,Produce,11,18,504.00,17,21
+S02,P052,Detergent 1kg,Home care,2,3,435.00,28,22
+S02,P014,Spinach 250g,Produce,9,19,418.00,21,23
+S02,P041,Tea 250g,Drinks,1,3,357.00,23,24
+S02,P033,Namkeen 400g,Snacks,2,4,340.00,41,25
+S02,P042,Coffee 100g,Drinks,1,2,314.00,25,26
+S02,P049,Apple juice 1L,Drinks,1,3,288.00,46,27
+S02,P025,Oil 1L,Pantry,2,2,272.00,31,28
+S02,P060,Garbage bags 30pcs,Home care,1,3,252.00,42,29
+S02,P056,Handwash 500ml,Home care,1,3,240.00,29,30
+S02,P038,Cashews 250g,Snacks,1,1,195.00,26,31
+S02,P051,Dishwash 500ml,Home care,1,2,176.00,47,32
+S02,P044,Cola 2L,Drinks,1,2,140.00,43,33
+S02,P035,Popcorn 100g,Snacks,2,3,123.00,50,34
+S02,P021,Rice 1kg,Pantry,1,1,88.00,44,35
+S02,P024,Salt 1kg,Pantry,2,4,88.00,55,35
+S02,P050,Water 2L,Drinks,2,3,87.00,52,36
+S02,P030,Besan 1kg,Pantry,1,1,86.00,37,37
+S02,P036,Crackers 200g,Snacks,1,1,49.00,48,38
+S03,P009,Ghee 500ml,Dairy,6,12,3300.00,1,1
+S03,P005,Cheese 200g,Dairy,10,20,2440.00,2,2
+S03,P012,Apples 1kg,Produce,9,17,2346.00,3,3
+S03,P018,Grapes 500g,Produce,13,26,1768.00,8,4
+S03,P004,Paneer 200g,Dairy,10,22,1716.00,6,5
+S03,P003,Butter 100g,Dairy,14,28,1372.00,9,6
+S03,P008,Cream 200ml,Dairy,10,21,1365.00,6,7
+S03,P010,Lassi 1L,Dairy,7,16,1232.00,5,8
+S03,P006,Buttermilk 1L,Dairy,12,24,1104.00,11,9
+S03,P002,Curd 400g,Dairy,13,28,1064.00,14,10
+S03,P020,Cucumbers 1kg,Produce,13,24,1056.00,15,11
+S03,P019,Carrots 1kg,Produce,11,21,1029.00,12,12
+S03,P013,Oranges 1kg,Produce,7,12,1008.00,4,13
+S03,P001,Milk 1L,Dairy,10,17,918.00,10,14
+S03,P007,Yogurt 400g,Dairy,6,12,876.00,7,15
+S03,P015,Onions 1kg,Produce,10,23,713.00,18,16
+S03,P011,Bananas 1kg,Produce,8,14,560.00,13,17
+S03,P044,Cola 2L,Drinks,3,8,560.00,43,17
+S03,P016,Potatoes 1kg,Produce,9,18,504.00,17,18
+S03,P027,Rajma 500g,Pantry,2,5,485.00,33,19
+S03,P017,Tomatoes 1kg,Produce,5,14,476.00,16,20
+S03,P022,Atta 5kg,Pantry,1,2,434.00,19,21
+S03,P053,Floor cleaner 1L,Home care,1,3,432.00,32,22
+S03,P046,Coconut water 1L,Drinks,1,3,393.00,27,23
+S03,P041,Tea 250g,Drinks,1,3,357.00,23,24
+S03,P048,Lime juice 500ml,Drinks,2,4,288.00,57,25
+S03,P049,Apple juice 1L,Drinks,1,3,288.00,46,25
+S03,P025,Oil 1L,Pantry,1,2,272.00,31,26
+S03,P051,Dishwash 500ml,Home care,1,3,264.00,47,27
+S03,P014,Spinach 250g,Produce,7,11,242.00,21,28
+S03,P034,Chocolate 100g,Snacks,1,3,213.00,40,29
+S03,P038,Cashews 250g,Snacks,1,1,195.00,26,30
+S03,P054,Tissues 100pcs,Home care,1,3,180.00,49,31
+S03,P058,Toothpaste 150g,Home care,1,2,160.00,36,32
+S03,P036,Crackers 200g,Snacks,1,3,147.00,48,33
+S03,P047,Mango drink 1L,Drinks,1,2,132.00,44,34
+S03,P026,Toor dal 1kg,Pantry,1,1,122.00,35,35
+S03,P023,Sugar 1kg,Pantry,1,1,44.00,54,36
+S03,P035,Popcorn 100g,Snacks,1,1,41.00,50,37
+S03,P031,Chips 100g,Snacks,1,1,38.00,56,38
+S04,P009,Ghee 500ml,Dairy,11,21,5775.00,1,1
+S04,P013,Oranges 1kg,Produce,14,35,2940.00,4,2
+S04,P004,Paneer 200g,Dairy,13,26,2028.00,6,3
+S04,P018,Grapes 500g,Produce,14,29,1972.00,8,4
+S04,P005,Cheese 200g,Dairy,7,14,1708.00,2,5
+S04,P008,Cream 200ml,Dairy,11,23,1495.00,6,6
+S04,P010,Lassi 1L,Dairy,9,18,1386.00,5,7
+S04,P012,Apples 1kg,Produce,7,10,1380.00,3,8
+S04,P040,Muesli 500g,Snacks,2,6,1320.00,20,9
+S04,P057,Shampoo 200ml,Home care,3,7,1225.00,30,10
+S04,P019,Carrots 1kg,Produce,13,22,1078.00,12,11
+S04,P006,Buttermilk 1L,Dairy,9,21,966.00,11,12
+S04,P007,Yogurt 400g,Dairy,6,13,949.00,7,13
+S04,P017,Tomatoes 1kg,Produce,10,23,782.00,16,14
+S04,P039,Almonds 250g,Snacks,2,4,736.00,45,15
+S04,P002,Curd 400g,Dairy,10,19,722.00,14,16
+S04,P011,Bananas 1kg,Produce,9,18,720.00,13,17
+S04,P020,Cucumbers 1kg,Produce,7,15,660.00,15,18
+S04,P001,Milk 1L,Dairy,6,12,648.00,10,19
+S04,P053,Floor cleaner 1L,Home care,2,4,576.00,32,20
+S04,P016,Potatoes 1kg,Produce,11,20,560.00,17,21
+S04,P015,Onions 1kg,Produce,10,17,527.00,18,22
+S04,P003,Butter 100g,Dairy,6,10,490.00,9,23
+S04,P029,Oats 1kg,Pantry,2,3,477.00,22,24
+S04,P052,Detergent 1kg,Home care,1,3,435.00,28,25
+S04,P022,Atta 5kg,Pantry,1,2,434.00,19,26
+S04,P058,Toothpaste 150g,Home care,2,5,400.00,36,27
+S04,P038,Cashews 250g,Snacks,1,2,390.00,26,28
+S04,P059,Laundry liquid 1L,Home care,1,2,344.00,24,29
+S04,P056,Handwash 500ml,Home care,2,4,320.00,29,30
+S04,P014,Spinach 250g,Produce,7,13,286.00,21,31
+S04,P046,Coconut water 1L,Drinks,1,2,262.00,27,32
+S04,P041,Tea 250g,Drinks,1,2,238.00,23,33
+S04,P034,Chocolate 100g,Snacks,1,3,213.00,40,34
+S04,P054,Tissues 100pcs,Home care,1,3,180.00,49,35
+S04,P042,Coffee 100g,Drinks,1,1,157.00,25,36
+S04,P023,Sugar 1kg,Pantry,1,3,132.00,54,37
+S04,P026,Toor dal 1kg,Pantry,1,1,122.00,35,38
+S04,P036,Crackers 200g,Snacks,1,2,98.00,48,39
+S04,P021,Rice 1kg,Pantry,1,1,88.00,44,40
+S04,P050,Water 2L,Drinks,1,3,87.00,52,41
+S04,P060,Garbage bags 30pcs,Home care,1,1,84.00,42,42
+S04,P031,Chips 100g,Snacks,1,2,76.00,56,43
+S04,P044,Cola 2L,Drinks,1,1,70.00,43,44
+S04,P032,Cookies 200g,Snacks,1,1,54.00,53,45
+S04,P045,Soda 750ml,Drinks,1,2,44.00,58,46
+S05,P009,Ghee 500ml,Dairy,6,16,4400.00,1,1
+S05,P013,Oranges 1kg,Produce,16,34,2856.00,4,2
+S05,P012,Apples 1kg,Produce,8,17,2346.00,3,3
+S05,P008,Cream 200ml,Dairy,10,22,1430.00,6,4
+S05,P001,Milk 1L,Dairy,13,26,1404.00,10,5
+S05,P006,Buttermilk 1L,Dairy,13,29,1334.00,11,6
+S05,P007,Yogurt 400g,Dairy,11,18,1314.00,7,7
+S05,P011,Bananas 1kg,Produce,15,31,1240.00,13,8
+S05,P005,Cheese 200g,Dairy,5,10,1220.00,2,9
+S05,P002,Curd 400g,Dairy,12,27,1026.00,14,10
+S05,P004,Paneer 200g,Dairy,7,13,1014.00,6,11
+S05,P010,Lassi 1L,Dairy,8,13,1001.00,5,12
+S05,P029,Oats 1kg,Pantry,3,6,954.00,22,13
+S05,P020,Cucumbers 1kg,Produce,12,19,836.00,15,14
+S05,P018,Grapes 500g,Produce,6,12,816.00,8,15
+S05,P017,Tomatoes 1kg,Produce,8,20,680.00,16,16
+S05,P040,Muesli 500g,Snacks,1,3,660.00,20,17
+S05,P019,Carrots 1kg,Produce,8,13,637.00,12,18
+S05,P003,Butter 100g,Dairy,6,11,539.00,9,19
+S05,P016,Potatoes 1kg,Produce,9,19,532.00,17,20
+S05,P015,Onions 1kg,Produce,9,17,527.00,18,21
+S05,P042,Coffee 100g,Drinks,1,3,471.00,25,22
+S05,P038,Cashews 250g,Snacks,1,2,390.00,26,23
+S05,P052,Detergent 1kg,Home care,1,2,290.00,28,24
+S05,P032,Cookies 200g,Snacks,2,5,270.00,53,25
+S05,P014,Spinach 250g,Produce,6,12,264.00,21,26
+S05,P034,Chocolate 100g,Snacks,2,3,213.00,40,27
+S05,P055,Soap 4pcs,Home care,1,2,212.00,34,28
+S05,P043,Orange juice 1L,Drinks,1,2,200.00,38,29
+S05,P047,Mango drink 1L,Drinks,2,3,198.00,44,30
+S05,P049,Apple juice 1L,Drinks,2,2,192.00,46,31
+S05,P054,Tissues 100pcs,Home care,1,3,180.00,49,32
+S05,P033,Namkeen 400g,Snacks,1,2,170.00,41,33
+S05,P058,Toothpaste 150g,Home care,1,2,160.00,36,34
+S05,P028,Poha 1kg,Pantry,1,2,150.00,39,35
+S05,P025,Oil 1L,Pantry,1,1,136.00,31,36
+S05,P026,Toor dal 1kg,Pantry,1,1,122.00,35,37
+S05,P041,Tea 250g,Drinks,1,1,119.00,23,38
+S05,P027,Rajma 500g,Pantry,1,1,97.00,33,39
+S05,P056,Handwash 500ml,Home care,1,1,80.00,29,40
+S05,P045,Soda 750ml,Drinks,2,3,66.00,58,41
+S05,P036,Crackers 200g,Snacks,1,1,49.00,48,42
+S06,P009,Ghee 500ml,Dairy,15,61,16775.00,1,1
+S06,P005,Cheese 200g,Dairy,11,54,6588.00,2,2
+S06,P012,Apples 1kg,Produce,8,41,5658.00,3,3
+S06,P013,Oranges 1kg,Produce,9,38,3192.00,4,4
+S06,P007,Yogurt 400g,Dairy,10,43,3139.00,7,5
+S06,P003,Butter 100g,Dairy,16,64,3136.00,9,6
+S06,P008,Cream 200ml,Dairy,9,46,2990.00,6,7
+S06,P001,Milk 1L,Dairy,12,51,2754.00,10,8
+S06,P006,Buttermilk 1L,Dairy,11,58,2668.00,11,9
+S06,P019,Carrots 1kg,Produce,11,54,2646.00,12,10
+S06,P010,Lassi 1L,Dairy,7,31,2387.00,5,11
+S06,P041,Tea 250g,Drinks,4,19,2261.00,23,12
+S06,P020,Cucumbers 1kg,Produce,12,46,2024.00,15,13
+S06,P016,Potatoes 1kg,Produce,18,66,1848.00,17,14
+S06,P011,Bananas 1kg,Produce,10,46,1840.00,13,15
+S06,P029,Oats 1kg,Pantry,2,10,1590.00,22,16
+S06,P059,Laundry liquid 1L,Home care,2,9,1548.00,24,17
+S06,P017,Tomatoes 1kg,Produce,9,44,1496.00,16,18
+S06,P046,Coconut water 1L,Drinks,2,11,1441.00,27,19
+S06,P004,Paneer 200g,Dairy,4,14,1092.00,6,20
+S06,P015,Onions 1kg,Produce,8,34,1054.00,18,21
+S06,P002,Curd 400g,Dairy,5,27,1026.00,14,22
+S06,P043,Orange juice 1L,Drinks,2,10,1000.00,38,23
+S06,P044,Cola 2L,Drinks,2,9,630.00,43,24
+S06,P030,Besan 1kg,Pantry,1,7,602.00,37,25
+S06,P033,Namkeen 400g,Snacks,1,7,595.00,41,26
+S06,P038,Cashews 250g,Snacks,1,3,585.00,26,27
+S06,P014,Spinach 250g,Produce,10,23,506.00,21,28
+S06,P056,Handwash 500ml,Home care,2,6,480.00,29,29
+S06,P058,Toothpaste 150g,Home care,1,6,480.00,36,29
+S06,P018,Grapes 500g,Produce,3,7,476.00,8,30
+S06,P042,Coffee 100g,Drinks,1,3,471.00,25,31
+S06,P021,Rice 1kg,Pantry,1,5,440.00,44,32
+S06,P051,Dishwash 500ml,Home care,1,5,440.00,47,32
+S06,P047,Mango drink 1L,Drinks,1,6,396.00,44,33
+S06,P028,Poha 1kg,Pantry,1,5,375.00,39,34
+S06,P050,Water 2L,Drinks,2,11,319.00,52,35
+S06,P027,Rajma 500g,Pantry,1,3,291.00,33,36
+S06,P052,Detergent 1kg,Home care,1,2,290.00,28,37
+S06,P053,Floor cleaner 1L,Home care,1,2,288.00,32,38
+S06,P032,Cookies 200g,Snacks,1,4,216.00,53,39
+S06,P055,Soap 4pcs,Home care,1,2,212.00,34,40
+S06,P060,Garbage bags 30pcs,Home care,1,1,84.00,42,41
+S06,P031,Chips 100g,Snacks,1,2,76.00,56,42
+S06,P037,Peanuts 250g,Snacks,1,1,57.00,51,43
+S06,P036,Crackers 200g,Snacks,1,1,49.00,48,44
+S07,P009,Ghee 500ml,Dairy,7,14,3850.00,1,1
+S07,P010,Lassi 1L,Dairy,16,33,2541.00,5,2
+S07,P012,Apples 1kg,Produce,11,15,2070.00,3,3
+S07,P004,Paneer 200g,Dairy,11,20,1560.00,6,4
+S07,P005,Cheese 200g,Dairy,8,11,1342.00,2,5
+S07,P018,Grapes 500g,Produce,10,19,1292.00,8,6
+S07,P013,Oranges 1kg,Produce,8,15,1260.00,4,7
+S07,P008,Cream 200ml,Dairy,7,19,1235.00,6,8
+S07,P019,Carrots 1kg,Produce,13,25,1225.00,12,9
+S07,P007,Yogurt 400g,Dairy,7,16,1168.00,7,10
+S07,P001,Milk 1L,Dairy,11,18,972.00,10,11
+S07,P056,Handwash 500ml,Home care,4,11,880.00,29,12
+S07,P020,Cucumbers 1kg,Produce,9,18,792.00,15,13
+S07,P003,Butter 100g,Dairy,9,15,735.00,9,14
+S07,P016,Potatoes 1kg,Produce,12,25,700.00,17,15
+S07,P057,Shampoo 200ml,Home care,2,4,700.00,30,15
+S07,P006,Buttermilk 1L,Dairy,8,15,690.00,11,16
+S07,P011,Bananas 1kg,Produce,9,17,680.00,13,17
+S07,P022,Atta 5kg,Pantry,1,3,651.00,19,18
+S07,P002,Curd 400g,Dairy,8,16,608.00,14,19
+S07,P017,Tomatoes 1kg,Produce,9,17,578.00,16,20
+S07,P014,Spinach 250g,Produce,15,26,572.00,21,21
+S07,P015,Onions 1kg,Produce,9,15,465.00,18,22
+S07,P040,Muesli 500g,Snacks,1,2,440.00,20,23
+S07,P054,Tissues 100pcs,Home care,2,5,300.00,49,24
+S07,P052,Detergent 1kg,Home care,1,2,290.00,28,25
+S07,P053,Floor cleaner 1L,Home care,1,2,288.00,32,26
+S07,P046,Coconut water 1L,Drinks,1,2,262.00,27,27
+S07,P055,Soap 4pcs,Home care,1,2,212.00,34,28
+S07,P038,Cashews 250g,Snacks,1,1,195.00,26,29
+S07,P027,Rajma 500g,Pantry,1,2,194.00,33,30
+S07,P035,Popcorn 100g,Snacks,1,3,123.00,50,31
+S07,P041,Tea 250g,Drinks,1,1,119.00,23,32
+S07,P049,Apple juice 1L,Drinks,1,1,96.00,46,33
+S07,P021,Rice 1kg,Pantry,1,1,88.00,44,34
+S07,P050,Water 2L,Drinks,1,3,87.00,52,35
+S07,P033,Namkeen 400g,Snacks,1,1,85.00,41,36
+S07,P024,Salt 1kg,Pantry,1,3,66.00,55,37
+S07,P047,Mango drink 1L,Drinks,1,1,66.00,44,37
+S08,P009,Ghee 500ml,Dairy,10,26,7150.00,1,1
+S08,P013,Oranges 1kg,Produce,11,25,2100.00,4,2
+S08,P004,Paneer 200g,Dairy,9,23,1794.00,6,3
+S08,P005,Cheese 200g,Dairy,6,14,1708.00,2,4
+S08,P010,Lassi 1L,Dairy,10,20,1540.00,5,5
+S08,P018,Grapes 500g,Produce,12,22,1496.00,8,6
+S08,P012,Apples 1kg,Produce,6,10,1380.00,3,7
+S08,P008,Cream 200ml,Dairy,9,21,1365.00,6,8
+S08,P019,Carrots 1kg,Produce,12,24,1176.00,12,9
+S08,P003,Butter 100g,Dairy,12,22,1078.00,9,10
+S08,P002,Curd 400g,Dairy,13,26,988.00,14,11
+S08,P011,Bananas 1kg,Produce,14,23,920.00,13,12
+S08,P059,Laundry liquid 1L,Home care,2,5,860.00,24,13
+S08,P001,Milk 1L,Dairy,7,13,702.00,10,14
+S08,P020,Cucumbers 1kg,Produce,6,15,660.00,15,15
+S08,P040,Muesli 500g,Snacks,1,3,660.00,20,15
+S08,P014,Spinach 250g,Produce,13,28,616.00,21,16
+S08,P038,Cashews 250g,Snacks,1,3,585.00,26,17
+S08,P007,Yogurt 400g,Dairy,4,8,584.00,7,18
+S08,P057,Shampoo 200ml,Home care,1,3,525.00,30,19
+S08,P006,Buttermilk 1L,Dairy,6,11,506.00,11,20
+S08,P029,Oats 1kg,Pantry,1,3,477.00,22,21
+S08,P021,Rice 1kg,Pantry,3,5,440.00,44,22
+S08,P015,Onions 1kg,Produce,5,13,403.00,18,23
+S08,P017,Tomatoes 1kg,Produce,6,11,374.00,16,24
+S08,P026,Toor dal 1kg,Pantry,1,3,366.00,35,25
+S08,P016,Potatoes 1kg,Produce,6,13,364.00,17,26
+S08,P049,Apple juice 1L,Drinks,1,3,288.00,46,27
+S08,P035,Popcorn 100g,Snacks,3,7,287.00,50,28
+S08,P028,Poha 1kg,Pantry,1,3,225.00,39,29
+S08,P022,Atta 5kg,Pantry,1,1,217.00,19,30
+S08,P055,Soap 4pcs,Home care,1,2,212.00,34,31
+S08,P027,Rajma 500g,Pantry,1,2,194.00,33,32
+S08,P025,Oil 1L,Pantry,1,1,136.00,31,33
+S08,P037,Peanuts 250g,Snacks,1,2,114.00,51,34
+S08,P043,Orange juice 1L,Drinks,1,1,100.00,38,35
+S08,P058,Toothpaste 150g,Home care,1,1,80.00,36,36
+S08,P047,Mango drink 1L,Drinks,1,1,66.00,44,37
+S09,P009,Ghee 500ml,Dairy,13,30,8250.00,1,1
+S09,P005,Cheese 200g,Dairy,17,34,4148.00,2,2
+S09,P012,Apples 1kg,Produce,14,28,3864.00,3,3
+S09,P007,Yogurt 400g,Dairy,14,30,2190.00,7,4
+S09,P008,Cream 200ml,Dairy,11,23,1495.00,6,5
+S09,P003,Butter 100g,Dairy,12,28,1372.00,9,6
+S09,P004,Paneer 200g,Dairy,8,16,1248.00,6,7
+S09,P019,Carrots 1kg,Produce,13,24,1176.00,12,8
+S09,P018,Grapes 500g,Produce,9,17,1156.00,8,9
+S09,P010,Lassi 1L,Dairy,8,15,1155.00,5,10
+S09,P013,Oranges 1kg,Produce,8,13,1092.00,4,11
+S09,P011,Bananas 1kg,Produce,11,24,960.00,13,12
+S09,P022,Atta 5kg,Pantry,2,4,868.00,19,13
+S09,P002,Curd 400g,Dairy,11,22,836.00,14,14
+S09,P001,Milk 1L,Dairy,9,15,810.00,10,15
+S09,P017,Tomatoes 1kg,Produce,9,22,748.00,16,16
+S09,P020,Cucumbers 1kg,Produce,10,17,748.00,15,16
+S09,P015,Onions 1kg,Produce,9,21,651.00,18,17
+S09,P006,Buttermilk 1L,Dairy,7,14,644.00,11,18
+S09,P014,Spinach 250g,Produce,13,22,484.00,21,19
+S09,P016,Potatoes 1kg,Produce,10,17,476.00,17,20
+S09,P040,Muesli 500g,Snacks,1,2,440.00,20,21
+S09,P029,Oats 1kg,Pantry,1,2,318.00,22,22
+S09,P028,Poha 1kg,Pantry,2,4,300.00,39,23
+S09,P056,Handwash 500ml,Home care,1,3,240.00,29,24
+S09,P052,Detergent 1kg,Home care,1,1,145.00,28,25
+S09,P047,Mango drink 1L,Drinks,1,2,132.00,44,26
+S09,P030,Besan 1kg,Pantry,1,1,86.00,37,27
+S10,P005,Cheese 200g,Dairy,11,43,5246.00,2,1
+S10,P004,Paneer 200g,Dairy,14,60,4680.00,6,2
+S10,P009,Ghee 500ml,Dairy,4,17,4675.00,1,3
+S10,P018,Grapes 500g,Produce,13,59,4012.00,8,4
+S10,P008,Cream 200ml,Dairy,12,51,3315.00,6,5
+S10,P007,Yogurt 400g,Dairy,11,45,3285.00,7,6
+S10,P010,Lassi 1L,Dairy,12,39,3003.00,5,7
+S10,P012,Apples 1kg,Produce,6,21,2898.00,3,8
+S10,P013,Oranges 1kg,Produce,7,31,2604.00,4,9
+S10,P001,Milk 1L,Dairy,7,38,2052.00,10,10
+S10,P011,Bananas 1kg,Produce,11,51,2040.00,13,11
+S10,P003,Butter 100g,Dairy,11,39,1911.00,9,12
+S10,P002,Curd 400g,Dairy,9,46,1748.00,14,13
+S10,P006,Buttermilk 1L,Dairy,12,36,1656.00,11,14
+S10,P042,Coffee 100g,Drinks,3,10,1570.00,25,15
+S10,P040,Muesli 500g,Snacks,2,7,1540.00,20,16
+S10,P017,Tomatoes 1kg,Produce,11,42,1428.00,16,17
+S10,P020,Cucumbers 1kg,Produce,9,32,1408.00,15,18
+S10,P016,Potatoes 1kg,Produce,8,39,1092.00,17,19
+S10,P015,Onions 1kg,Produce,8,28,868.00,18,20
+S10,P060,Garbage bags 30pcs,Home care,2,9,756.00,42,21
+S10,P027,Rajma 500g,Pantry,2,6,582.00,33,22
+S10,P028,Poha 1kg,Pantry,1,6,450.00,39,23
+S10,P019,Carrots 1kg,Produce,3,9,441.00,12,24
+S10,P053,Floor cleaner 1L,Home care,1,3,432.00,32,25
+S10,P030,Besan 1kg,Pantry,1,5,430.00,37,26
+S10,P037,Peanuts 250g,Snacks,2,7,399.00,51,27
+S10,P046,Coconut water 1L,Drinks,1,3,393.00,27,28
+S10,P036,Crackers 200g,Snacks,3,8,392.00,48,29
+S10,P038,Cashews 250g,Snacks,1,2,390.00,26,30
+S10,P039,Almonds 250g,Snacks,1,2,368.00,45,31
+S10,P026,Toor dal 1kg,Pantry,1,3,366.00,35,32
+S10,P035,Popcorn 100g,Snacks,2,8,328.00,50,33
+S10,P014,Spinach 250g,Produce,3,13,286.00,21,34
+S10,P058,Toothpaste 150g,Home care,1,3,240.00,36,35
+S10,P031,Chips 100g,Snacks,1,4,152.00,56,36
+S10,P034,Chocolate 100g,Snacks,1,2,142.00,40,37
+S10,P023,Sugar 1kg,Pantry,1,2,88.00,54,38
+S10,P024,Salt 1kg,Pantry,2,4,88.00,55,38
+S11,P009,Ghee 500ml,Dairy,7,13,3575.00,1,1
+S11,P012,Apples 1kg,Produce,10,18,2484.00,3,2
+S11,P005,Cheese 200g,Dairy,10,20,2440.00,2,3
+S11,P022,Atta 5kg,Pantry,4,10,2170.00,19,4
+S11,P004,Paneer 200g,Dairy,10,23,1794.00,6,5
+S11,P010,Lassi 1L,Dairy,11,20,1540.00,5,6
+S11,P006,Buttermilk 1L,Dairy,14,32,1472.00,11,7
+S11,P007,Yogurt 400g,Dairy,10,20,1460.00,7,8
+S11,P008,Cream 200ml,Dairy,9,20,1300.00,6,9
+S11,P001,Milk 1L,Dairy,11,23,1242.00,10,10
+S11,P013,Oranges 1kg,Produce,6,14,1176.00,4,11
+S11,P018,Grapes 500g,Produce,8,17,1156.00,8,12
+S11,P003,Butter 100g,Dairy,12,22,1078.00,9,13
+S11,P002,Curd 400g,Dairy,11,25,950.00,14,14
+S11,P020,Cucumbers 1kg,Produce,10,15,660.00,15,15
+S11,P017,Tomatoes 1kg,Produce,10,19,646.00,16,16
+S11,P019,Carrots 1kg,Produce,7,12,588.00,12,17
+S11,P059,Laundry liquid 1L,Home care,2,3,516.00,24,18
+S11,P029,Oats 1kg,Pantry,1,3,477.00,22,19
+S11,P014,Spinach 250g,Produce,9,21,462.00,21,20
+S11,P052,Detergent 1kg,Home care,1,3,435.00,28,21
+S11,P016,Potatoes 1kg,Produce,6,13,364.00,17,22
+S11,P030,Besan 1kg,Pantry,2,4,344.00,37,23
+S11,P011,Bananas 1kg,Produce,4,8,320.00,13,24
+S11,P027,Rajma 500g,Pantry,1,3,291.00,33,25
+S11,P053,Floor cleaner 1L,Home care,2,2,288.00,32,26
+S11,P015,Onions 1kg,Produce,5,9,279.00,18,27
+S11,P046,Coconut water 1L,Drinks,1,2,262.00,27,28
+S11,P034,Chocolate 100g,Snacks,1,3,213.00,40,29
+S11,P055,Soap 4pcs,Home care,1,2,212.00,34,30
+S11,P036,Crackers 200g,Snacks,2,4,196.00,48,31
+S11,P021,Rice 1kg,Pantry,1,2,176.00,44,32
+S11,P024,Salt 1kg,Pantry,3,8,176.00,55,32
+S11,P037,Peanuts 250g,Snacks,1,3,171.00,51,33
+S11,P056,Handwash 500ml,Home care,2,2,160.00,29,34
+S11,P026,Toor dal 1kg,Pantry,1,1,122.00,35,35
+S11,P041,Tea 250g,Drinks,1,1,119.00,23,36
+S11,P043,Orange juice 1L,Drinks,1,1,100.00,38,37
+S11,P058,Toothpaste 150g,Home care,1,1,80.00,36,38
+S11,P045,Soda 750ml,Drinks,1,2,44.00,58,39
+S12,P009,Ghee 500ml,Dairy,9,18,4950.00,1,1
+S12,P012,Apples 1kg,Produce,9,21,2898.00,3,2
+S12,P005,Cheese 200g,Dairy,9,18,2196.00,2,3
+S12,P008,Cream 200ml,Dairy,13,28,1820.00,6,4
+S12,P013,Oranges 1kg,Produce,10,20,1680.00,4,5
+S12,P018,Grapes 500g,Produce,11,24,1632.00,8,6
+S12,P007,Yogurt 400g,Dairy,10,18,1314.00,7,7
+S12,P004,Paneer 200g,Dairy,6,16,1248.00,6,8
+S12,P025,Oil 1L,Pantry,3,9,1224.00,31,9
+S12,P019,Carrots 1kg,Produce,11,21,1029.00,12,10
+S12,P001,Milk 1L,Dairy,9,19,1026.00,10,11
+S12,P010,Lassi 1L,Dairy,7,13,1001.00,5,12
+S12,P003,Butter 100g,Dairy,9,19,931.00,9,13
+S12,P020,Cucumbers 1kg,Produce,10,21,924.00,15,14
+S12,P014,Spinach 250g,Produce,17,37,814.00,21,15
+S12,P002,Curd 400g,Dairy,9,21,798.00,14,16
+S12,P016,Potatoes 1kg,Produce,12,25,700.00,17,17
+S12,P015,Onions 1kg,Produce,10,21,651.00,18,18
+S12,P022,Atta 5kg,Pantry,1,3,651.00,19,18
+S12,P011,Bananas 1kg,Produce,7,14,560.00,13,19
+S12,P040,Muesli 500g,Snacks,1,2,440.00,20,20
+S12,P038,Cashews 250g,Snacks,1,2,390.00,26,21
+S12,P017,Tomatoes 1kg,Produce,6,11,374.00,16,22
+S12,P006,Buttermilk 1L,Dairy,4,8,368.00,11,23
+S12,P059,Laundry liquid 1L,Home care,1,2,344.00,24,24
+S12,P033,Namkeen 400g,Snacks,1,3,255.00,41,25
+S12,P026,Toor dal 1kg,Pantry,1,2,244.00,35,26
+S12,P041,Tea 250g,Drinks,1,2,238.00,23,27
+S12,P047,Mango drink 1L,Drinks,1,3,198.00,44,28
+S12,P039,Almonds 250g,Snacks,1,1,184.00,45,29
+S12,P058,Toothpaste 150g,Home care,1,2,160.00,36,30
+S12,P034,Chocolate 100g,Snacks,1,2,142.00,40,31
+S12,P023,Sugar 1kg,Pantry,1,3,132.00,54,32
+S12,P043,Orange juice 1L,Drinks,1,1,100.00,38,33
+S12,P060,Garbage bags 30pcs,Home care,1,1,84.00,42,34
+S12,P031,Chips 100g,Snacks,1,2,76.00,56,35
+S12,P032,Cookies 200g,Snacks,1,1,54.00,53,36
+S12,P024,Salt 1kg,Pantry,1,1,22.00,55,37
