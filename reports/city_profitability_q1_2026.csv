@@ -1,0 +1,4 @@
+city,orders,open_days,contribution,operating_profit,fixed_cost,waste_cost,loss_orders,high_cost_orders,delivery_cost,net_revenue,loss_making_stores,operating_margin_pct
+Mumbai,37747,359,1602501.0,320663.0,1156500.0,125338.0,7083,4152,1506915.0,16833530.0,1,1.905
+Pune,30613,358,1359027.0,234351.0,967500.0,157176.0,5686,3281,1221929.0,13775837.0,1,1.701
+Navi Mumbai,31640,357,1267034.0,186515.0,909000.0,171519.0,6323,3379,1258699.0,13988584.0,2,1.333

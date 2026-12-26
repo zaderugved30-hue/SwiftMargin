@@ -1,0 +1,13 @@
+store_id,area,city,orders,high_cost_orders,negative_orders,negative_at_or_above_51,negative_below_51,negative_pct,high_cost_pct,delivery_cost_per_order,contribution_per_order
+S07,Kharghar,Navi Mumbai,10007,285,3055,147,2908,30.529,2.848,37.95,20.35
+S02,Dadar,Mumbai,9101,284,2769,146,2623,30.425,3.121,37.96,20.99
+S01,Andheri,Mumbai,10291,281,1389,64,1325,13.497,2.731,38.05,51.63
+S03,Powai,Mumbai,10528,312,1359,76,1283,12.908,2.964,37.97,52.34
+S09,Baner,Pune,9192,251,1200,57,1143,13.055,2.731,38.04,51.63
+S05,Vashi,Navi Mumbai,8525,215,1108,57,1051,12.997,2.522,37.88,51.66
+S11,Wakad,Pune,5811,2510,2518,1503,1015,43.332,43.194,47.64,11.24
+S12,Hadapsar,Pune,8030,277,1009,61,948,12.565,3.45,38.09,53.2
+S10,Kothrud,Pune,7580,243,959,62,897,12.652,3.206,38.2,51.71
+S06,Nerul,Navi Mumbai,6877,214,914,51,863,13.291,3.112,37.92,51.65
+S04,Borivali,Mumbai,7827,3275,1566,973,593,20.008,41.842,47.28,42.05
+S08,Airoli,Navi Mumbai,6231,2665,1246,809,437,19.997,42.77,47.38,42.97
